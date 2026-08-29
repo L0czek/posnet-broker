@@ -1,0 +1,25 @@
+[Unit]
+Description=POSNet Printer Broker - Share a thermal printer among multiple clients
+Documentation=https://github.com/yourorg/posnet-broker
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=posnet
+Group=posnet
+ExecStart=/usr/local/bin/posnet-broker \
+    --broker-port 9000 \
+    --printer-host localhost \
+    --printer-port 9100
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=posnet-broker
+
+# Environment (optional - uncomment and modify as needed)
+# Environment="RUST_LOG=info"
+
+[Install]
+WantedBy=multi-user.target

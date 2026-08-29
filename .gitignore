@@ -1,0 +1,50 @@
+# Rust / Cargo
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+*.profraw
+*.profdata
+coverage/
+tarpaulin-report.html
+
+# Temporary files
+/tmp/
+*.tmp
+temp/
+*.bak
+
+# Binary releases (if you don't commit them)
+posnet-broker-*
+*.deb
+*.rpm
+*.pkg.tar.zst
+
+# Documentation build artifacts
+doc/
